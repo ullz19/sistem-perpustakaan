@@ -49,7 +49,7 @@ function renderPage(buku, pesan) {
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f2f4f7; color: #1f2937; }
-  header { background: #1e3a5f; color: #fff; padding: 28px 20px; }
+  header { background: #722F37; color: #fff; padding: 28px 20px; }
   header .wrap, main { max-width: 900px; margin: 0 auto; }
   header h1 { margin: 0 0 6px; font-size: 28px; }
   header p { margin: 0; color: #cbd5e1; }

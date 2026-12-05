@@ -13,4 +13,4 @@ INSERT INTO buku (judul, penulis, status) VALUES
   ('HALO', 'I am', 'Hereee'),
   ('aul', 'mw', 'pisang'),
   ('AUL', 'PUNYA', 'DURIAN'),
-  ('basis data', 'dosen', 'Tersedia'); 
+  ('basis data', 'dosen', 'Dipinjam'); 
